@@ -1,11 +1,12 @@
 def hotel_cost(num_nights):
-    """Calculate the total cost of hotel stay based on the number of nights."""
+    """Calculates the total cost of hotel stay
+    based on the number of nights."""
     price_per_night = 1200.00
     return num_nights * price_per_night
 
 
 def plane_cost(city_flight):
-    """Return the flight cost based on the chosen
+    """Returns the flight cost based on the chosen
         South African destination city."""
     city = city_flight.lower()
     if city == "cape town":
@@ -21,13 +22,14 @@ def plane_cost(city_flight):
 
 
 def car_rental(rental_days):
-    """Calculate the total cost of car rental based on the number of days."""
+    """Calculates the total cost of car rental based on the number of days."""
     daily_rate = 450
     return rental_days * daily_rate
 
 
 def holiday_cost(num_nights, city_flight, rental_days):
-    """Calculate and return the total holiday cost by aggregating hotel."""
+    """Calculates and returns the total holiday cost by aggregating
+    hotel, flight, and car rental costs."""
     total_hotel = hotel_cost(num_nights)
     total_plane = plane_cost(city_flight)
     total_car = car_rental(rental_days)
@@ -35,7 +37,7 @@ def holiday_cost(num_nights, city_flight, rental_days):
 
 
 def get_valid_number(prompt):
-    """Prompt the user for a non-negative integer input until valid."""
+    """Prompts the user for a non-negative integer input until valid."""
     while True:
         try:
             value = int(input(prompt))
@@ -47,7 +49,7 @@ def get_valid_number(prompt):
 
 
 def main():
-    """Run the main interactive holiday cost calculator."""
+    """Runs the main interactive holiday cost calculator."""
     destinations = {
         "1": "Cape Town",
         "2": "Durban",
